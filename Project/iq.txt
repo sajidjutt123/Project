@@ -1,0 +1,239 @@
+E
+What comes next in the sequence: 2, 4, 6, 8, __?
+9
+10
+11
+12
+2
+
+E
+If a triangle has three equal sides, what is it called?
+Right triangle
+Isosceles triangle
+Equilateral triangle
+Scalene triangle
+3
+
+E
+Ali is 10 years old. His brother is twice his age. How old is his brother?
+15
+18
+20
+25
+3
+
+E
+Which number is the smallest?
+-5
+0
+3
+7
+1
+
+E
+If 5 + 3 = 8, then 8 - 3 = ?
+4
+5
+6
+7
+2
+
+E
+Which shape has four equal sides and four right angles?
+Triangle
+Rectangle
+Square
+Circle
+3
+
+E
+How many minutes are there in one hour?
+30
+45
+60
+90
+3
+
+E
+If today is Monday, what day will it be after 2 days?
+Tuesday
+Wednesday
+Thursday
+Friday
+2
+
+E
+Which number is an even number?
+3
+5
+7
+8
+4
+
+E
+Which of these is the odd one out?
+Apple
+Banana
+Carrot
+Grapes
+3
+
+M
+What comes next in the sequence: 3, 6, 12, 24, __?
+30
+36
+40
+48
+4
+
+M
+If the pattern is A, C, E, G, __, which letter comes next?
+H
+I
+J
+K
+2
+
+M
+A clock shows 3:15. What is the angle between the hour and minute hand approximately?
+0 degrees
+45 degrees
+90 degrees
+180 degrees
+2
+
+M
+If 2x = 10, what is x?
+2
+4
+5
+10
+3
+
+M
+A shop gives a 10% discount on a 100 rupee item. What is the final price?
+80
+85
+90
+95
+3
+
+M
+Which of the following is the next prime number after 7?
+8
+9
+10
+11
+4
+
+M
+If a rectangle has length 8 and width 3, what is its area?
+11
+16
+21
+24
+3
+
+M
+Find the missing number: 5, 9, 13, 17, __
+18
+19
+21
+25
+3
+
+M
+If NORTH is coded as TROHN, what is SOUTH coded as?
+STUOH
+TSHUO
+TUOSH
+TUHSO
+3
+
+M
+A train travels 60 km in 1 hour. How far will it travel in 3.5 hours at the same speed?
+120 km
+180 km
+210 km
+240 km
+3
+
+H
+What comes next in the sequence: 1, 1, 2, 3, 5, 8, __?
+10
+11
+13
+15
+3
+
+H
+If 3x - 5 = 16, what is x?
+5
+7
+9
+11
+2
+
+H
+A man is 4 times as old as his son. In 20 years, he will be twice as old as his son. How old is the son now?
+5
+10
+15
+20
+2
+
+H
+In a certain code, CAT = 3120 and DOG = 4157 (C=3,A=1,T=20; D=4,O=15,G=7). What would "BAD" be?
+214
+2140
+2141
+2145
+2
+
+H
+The average of five numbers is 18. The sum of four of them is 70. What is the fifth number?
+10
+14
+18
+22
+4
+
+H
+A cube has a volume of 64 cubic units. What is the length of one edge?
+2
+3
+4
+8
+3
+
+H
+If the ratio of boys to girls in a class is 3:2 and there are 30 students, how many girls are there?
+10
+12
+15
+18
+2
+
+H
+If 5^x = 125, what is x?
+2
+3
+4
+5
+2
+
+H
+In a sequence, each term is twice the previous term minus 1. If the first term is 2, what is the third term?
+3
+5
+7
+9
+3
+
+H
+A rectangle has perimeter 30 and length 9. What is its width?
+3
+6
+7
+12
+2

@@ -1,0 +1,239 @@
+E
+What is the "brain" of the computer called?
+Monitor
+Keyboard
+CPU
+Mouse
+3
+
+E
+What does RAM stand for?
+Read Any Memory
+Run Access Memory
+Random Access Memory
+Rapid Active Memory
+3
+
+E
+Which of the following is an operating system?
+MS Word
+Google Chrome
+Windows
+Printer
+3
+
+E
+Which device is used to get a hard copy of documents?
+Scanner
+Monitor
+Keyboard
+Printer
+4
+
+E
+Which key is used to delete the character to the left of the cursor?
+Enter
+Spacebar
+Backspace
+Shift
+3
+
+E
+How many bits are there in one byte?
+2
+4
+8
+16
+3
+
+E
+Which of the following is a storage device?
+Mouse
+Hard disk
+Keyboard
+Microphone
+2
+
+E
+What does "www" stand for in a website address?
+World Wide Web
+World Wide Window
+Wide Web World
+Web World Wide
+1
+
+E
+Which of these is a programming language?
+Windows
+Excel
+C++
+PowerPoint
+3
+
+E
+Which device is mainly used to enter text into the computer?
+Monitor
+Keyboard
+Speaker
+Projector
+2
+
+M
+What does CPU stand for?
+Central Processing Unit
+Central Program Unit
+Computer Personal Unit
+Control Processing Unit
+1
+
+M
+Which type of memory is non-volatile (data is not lost when power is off)?
+RAM
+ROM
+Cache
+Register
+2
+
+M
+Which file extension is usually used for a C++ source file?
+.txt
+.doc
+.exe
+.cpp
+4
+
+M
+Which protocol is used to transfer web pages on the internet?
+FTP
+SMTP
+HTTP
+POP3
+3
+
+M
+What is the binary representation of the decimal number 10?
+1000
+1010
+1110
+1100
+2
+
+M
+Which loop in C++ always executes its body at least once?
+for loop
+while loop
+do-while loop
+infinite loop
+3
+
+M
+Which statement is used to exit a loop early in C++?
+continue
+return
+break
+goto
+3
+
+M
+What does IDE stand for in programming?
+Integrated Development Environment
+Internal Data Engine
+Internet Development Editor
+Input Device Emulator
+1
+
+M
+Which part of the CPU performs arithmetic and logical operations?
+Control Unit
+ALU
+RAM
+ROM
+2
+
+M
+Which network topology uses a central hub or switch?
+Ring
+Bus
+Star
+Mesh
+3
+
+H
+Which OOP feature allows the same function name to be used with different parameters?
+Encapsulation
+Inheritance
+Polymorphism
+Abstraction
+3
+
+H
+Which data structure follows the FIFO (First In First Out) principle?
+Stack
+Queue
+Array
+Tree
+2
+
+H
+What is the time complexity of binary search on a sorted array?
+O(n)
+O(n^2)
+O(log n)
+O(1)
+3
+
+H
+Which sorting algorithm uses the "divide and conquer" strategy and picks a pivot?
+Bubble sort
+Quick sort
+Selection sort
+Insertion sort
+2
+
+H
+What does SQL stand for?
+Simple Query Language
+Structured Query Language
+System Question Language
+Sequential Query Logic
+2
+
+H
+In the OSI model, the IP protocol mainly works at which layer?
+Application layer
+Transport layer
+Network layer
+Data link layer
+3
+
+H
+Which operator in C++ is used to allocate memory dynamically?
+malloc
+new
+alloc
+create
+2
+
+H
+What is a pointer in C++?
+A variable that stores data
+A variable that stores a memory address
+A function argument
+An input device
+2
+
+H
+What is a compiler?
+Hardware to speed up programs
+Program that translates source code into machine code
+Device to connect networks
+Program that edits text files
+2
+
+H
+Which of the following is an object-oriented programming language?
+HTML
+CSS
+C++
+SQL
+3
